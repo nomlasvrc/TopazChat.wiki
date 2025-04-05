@@ -11,8 +11,8 @@
 
 ### AutoPause.prefab
 プレイヤーが離れると自動で一時停止するようにするprefabです。TopazPlayerと同じ位置に置いてください。  
-`Pause Distance`が一時停止する距離、`Resume Distance`が再開する距離です。  
-一時停止と再開を繰り返してしまうのを避けるため、Resume DistanceはPause Distanceより小さな値にしてください。  
+`Pause Distance`が一時停止する距離、`Resume Distance`が再開する距離です。ギズモをオンにすると範囲を見ることができます。  
+一時停止と再開を繰り返してしまうのを避けるため、Resume DistanceはPause Distanceより十分に小さな値にしてください。  
 
 ### Controller_Mini.prefab
 Resyncと音量調整のみのコントローラーです。大規模ワールドなどにご利用ください。  
